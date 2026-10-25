@@ -1,0 +1,117 @@
+# SYNTHETIC PLACEHOLDER DATA - NOT AUTHORITATIVE FCA HANDBOOK TEXT.
+# Written from general knowledge for pipeline development. Structure (references,
+# provision types, cross-references, glossary markup) mirrors the Handbook. Some sentences
+# paraphrase, or may match, real Handbook wording; others are invented. Content is
+# unverified: do not rely on it. Replace with licensed data when available.
+
+SYSC 4: General organisational requirements
+4.1 General requirements
+4.1.1 R (1) A *firm* must have robust governance arrangements, which include a clear
+organisational structure with well-defined, transparent and consistent lines of
+responsibility, effective processes to identify, manage, monitor and report the risks
+it is or might be exposed to, and internal control mechanisms.
+(2) The arrangements in (1) must be comprehensive and proportionate to the nature,
+scale and complexity of the *firm's* activities.
+4.1.2 G The matters dealt with in SYSC 4.1.1R are closely related to Principle 3 in
+PRIN 2.1.1R. A *firm* should also consider the risk control requirements in SYSC 7.
+4.1.3 R A *firm* must establish, implement and maintain decision-making procedures and
+an organisational structure which clearly specifies reporting lines and allocates
+functions and responsibilities.
+4.1.4 R A *firm* must take reasonable steps to ensure continuity and regularity in the
+performance of its *regulated activities*. To this end the *firm* must employ
+appropriate and proportionate systems, resources and procedures.
+4.1.5 G A *firm* should have a business continuity policy that is tested and reviewed
+regularly. The policy should cover, among other things, loss of key staff, loss of
+premises and failure of critical IT systems.
+4.1.6 E (1) A *firm* that has not tested its business continuity arrangements in the
+preceding twelve months may be relied on as tending to show contravention of 4.1.4R.
+(2) Testing in accordance with 4.1.5G may be relied on as tending to establish
+compliance with 4.1.4R.
+4.1.7 R A *firm* must monitor and, on a regular basis, evaluate the adequacy and
+effectiveness of its systems, internal control mechanisms and arrangements established
+in accordance with SYSC 4.1.1R, 4.1.3R and 4.1.4R, and take appropriate measures to
+address any deficiencies.
+
+4.2 Persons who effectively direct the business
+4.2.1 R The *senior personnel* of a *common platform firm* must be of sufficiently good
+repute and possess sufficient knowledge, skills and experience to perform their duties.
+4.2.2 G When assessing whether *senior personnel* are of good repute, a *firm* should
+take into account the criteria in FIT 2.1.
+4.2.3 D A *firm* must notify the *FCA* using the form specified in SUP 10C within seven
+business days of any change to the persons who effectively direct its business.
+
+SYSC 6: Compliance, internal audit and financial crime
+6.1 Compliance
+6.1.1 R A *firm* must establish, implement and maintain adequate policies and
+procedures sufficient to ensure compliance of the *firm*, including its managers,
+employees and *appointed representatives*, with its obligations under the *regulatory
+system*, and for countering the risk that the *firm* might be used to further
+*financial crime*.
+6.1.2 R A *common platform firm* must maintain a permanent and effective compliance
+function which operates independently and which has the following responsibilities:
+(1) to monitor and, on a regular basis, assess the adequacy and effectiveness of the
+measures put in place in accordance with 6.1.1R; and
+(2) to advise and assist the relevant persons responsible for carrying out *regulated
+activities* to comply with the *firm's* obligations.
+6.1.3 R In order to enable the compliance function to discharge its responsibilities
+properly and independently, a *firm* must ensure that:
+(a) the compliance function has the necessary authority, resources, expertise and
+access to all relevant information;
+(b) a compliance officer is appointed and is responsible for the compliance function
+and for any reporting as to compliance required by SYSC 6.1.2R;
+(c) the relevant persons involved in the compliance function are not involved in the
+performance of services or activities they monitor.
+6.1.4 G A *firm* that is not a *common platform firm* may adopt the requirements in
+SYSC 6.1.2R to SYSC 6.1.3R as guidance on how to meet SYSC 6.1.1R.
+6.1.5 G The requirement in 6.1.3R(c) need not be met if the *firm* can demonstrate that,
+in view of the nature, scale and complexity of its business, the requirement is not
+proportionate and that its compliance function continues to be effective.
+
+6.2 Internal audit
+6.2.1 R A *common platform firm* must, where appropriate and proportionate in view of
+the nature, scale and complexity of its business, establish and maintain an internal
+audit function which is separate and independent from the other functions and
+activities of the *firm*.
+6.2.2 G The internal audit function should evaluate the adequacy and effectiveness of
+the *firm's* systems, internal control mechanisms and arrangements, issue
+recommendations, and verify compliance with them.
+
+6.3 Financial crime
+6.3.1 R A *firm* must ensure that the policies and procedures established under SYSC
+6.1.1R include systems and controls that enable it to identify, assess, monitor and
+manage *money laundering* risk, and are comprehensive and proportionate.
+6.3.2 G In identifying its *money laundering* risk a *firm* should consider a range of
+factors, including its customer, product and activity profiles, its distribution
+channels, and the complexity and volume of its transactions.
+6.3.3 R A *firm* must carry out a regular assessment of the adequacy of the systems and
+controls in 6.3.1R to ensure that they continue to comply with that rule.
+6.3.4 R A *firm* must allocate to a director or *senior manager* overall responsibility
+within the *firm* for the establishment and maintenance of effective anti-money
+laundering systems and controls.
+6.3.5 G The *FCA* provides further guidance on financial crime systems and controls in
+FCG, which a *firm* may find helpful in meeting SYSC 6.3.1R.
+Page 12 of 40
+
+SYSC 7: Risk control
+7.1 Risk control
+7.1.1 G Firms should consider the general requirement on risk management in SYSC
+4.1.1R together with this chapter.
+7.1.2 R A *common platform firm* must establish, implement and maintain adequate risk
+management policies and procedures, including effective procedures for risk assessment,
+which identify the risks relating to the *firm's* activities, processes and systems, and
+where appropriate, set the level of risk tolerated by the *firm*.
+7.1.3 R A *common platform firm* must adopt effective arrangements, processes and
+mechanisms to manage the risks relating to the *firm's* activities, processes and
+systems, in light of that level of risk tolerance.
+7.1.4 R The *management body* of a *firm* must approve and periodically review the
+strategies and policies for taking up, managing, monitoring and mitigating the risks
+the *firm* is or might be exposed to.
+7.1.5 G In setting its risk appetite, a *firm* should take into account its business
+model, its capital and liquidity position, and the interests of its *customers*.
+7.1.6 R Where appropriate and proportionate in view of the nature, scale and complexity
+of its business, a *common platform firm* must establish and maintain a risk management
+function that operates independently and is responsible for implementing the policies
+and procedures referred to in 7.1.2R.
+7.1.7 G A *firm* that is significant in terms of its size, internal organisation and
+the nature, scope and complexity of its activities should establish a risk committee
+composed of members of the *management body* who do not perform any executive function.

@@ -1,0 +1,114 @@
+# SYNTHETIC PLACEHOLDER DATA - NOT AUTHORITATIVE FCA HANDBOOK TEXT.
+# Written from general knowledge for pipeline development. Structure (references,
+# provision types, cross-references, glossary markup) mirrors the Handbook. Some sentences
+# paraphrase, or may match, real Handbook wording; others are invented. Content is
+# unverified: do not rely on it. Replace with licensed data when available.
+
+COBS 2: Conduct of business obligations
+2.1 Acting honestly, fairly and professionally
+2.1.1 R (1) A *firm* must act honestly, fairly and professionally in accordance with
+the best interests of its *client* (the client's best interests rule).
+(2) This rule applies in relation to *designated investment business* carried on for a
+*retail client* and, in relation to MiFID business, for any other *client*.
+2.1.2 R A *firm* must not, in any communication relating to *designated investment
+business*, seek to exclude or restrict any duty or liability it may have to a *client*
+under the *regulatory system*.
+2.1.3 G The client's best interests rule in COBS 2.1.1R is a specific application of
+Principle 6 in PRIN 2.1.1R.
+
+2.2 Information disclosure before providing services
+2.2.1 R A *firm* must provide appropriate information in a comprehensible form to a
+*client* about the *firm* and its services, the costs and associated charges, and the
+designated investments and proposed investment strategies, so that the *client* is
+reasonably able to understand the nature and risks of the service.
+2.2.2 G The information in 2.2.1R may be provided in a standardised format.
+
+2.3 Inducements
+2.3.1 R A *firm* must not pay or accept any fee or commission, or provide or receive
+any non-monetary benefit, in relation to *designated investment business* carried on
+for a *client*, unless the payment or benefit is designed to enhance the quality of the
+service to the *client* and does not impair compliance with COBS 2.1.1R.
+2.3.2 G Acceptable minor non-monetary benefits may include generic information about a
+financial instrument, participation in conferences on the benefits of an instrument,
+and hospitality of a reasonable de minimis value.
+
+COBS 4: Communicating with clients, including financial promotions
+4.1 Application
+4.1.1 R This chapter applies to a *firm* communicating with a *client* in relation to
+its *designated investment business* and communicating or approving a *financial
+promotion*.
+4.1.2 G The rules in this chapter apply alongside Principle 7 in PRIN 2.1.1R and, where
+relevant, Principle 12 and PRIN 2.2.1R.
+4.2 Fair, clear and not misleading communications
+4.2.1 R (1) A *firm* must ensure that a communication or a *financial promotion* is
+fair, clear and not misleading.
+(2) This rule applies in relation to communications to *clients* and to *financial
+promotions* communicated or approved by the *firm*.
+4.2.2 G The fair, clear and not misleading rule applies in a way that is appropriate
+and proportionate, taking into account the means of communication and what information
+the communication is intended to convey.
+4.2.3 G A communication will usually not be fair, clear and not misleading if it
+emphasises potential benefits without also giving a fair and prominent indication of
+relevant risks.
+4.2.4 G A *firm* should ensure that the information in a communication is sufficient
+for, and presented in a way likely to be understood by, the average member of the group
+to whom it is directed.
+4.2.5 E (1) Including a comparison with another product that is not meaningful, fair
+and balanced may be relied on as tending to show contravention of COBS 4.2.1R.
+(2) Stating the sources of information used in a comparison may be relied on as
+tending to establish compliance with 4.2.1R.
+
+4.5 Communicating with retail clients
+4.5.1 R A *firm* must ensure that information addressed to or likely to be received by
+a *retail client* includes the name of the *firm*, is accurate, and does not emphasise
+potential benefits without giving a fair and prominent indication of relevant risks.
+4.5.2 R Information about past performance must not be the most prominent feature of a
+communication, and must include appropriate information covering at least the
+immediately preceding five years.
+4.5.3 G A *firm* should consider whether omitting a relevant fact will result in
+information being insufficient, unclear, unfair or misleading.
+
+4.10 Systems and controls and approving financial promotions
+4.10.1 R A *firm* must not approve a *financial promotion* for communication by an
+unauthorised person unless it has the competence and expertise to do so, and has
+confirmed the promotion complies with COBS 4.2.1R.
+4.10.2 G A *firm* approving a *financial promotion* should have regard to SYSC 6.1.1R in
+designing its approval procedures.
+
+COBS 9: Suitability
+9.1 Application
+9.1.1 R This chapter applies to a *firm* which makes a *personal recommendation* to a
+*retail client* in relation to a *designated investment*.
+9.2 Assessing suitability
+9.2.1 R (1) A *firm* must take reasonable steps to ensure that a *personal
+recommendation*, or a decision to trade, is suitable for its *client*.
+(2) When making the *personal recommendation* the *firm* must obtain the necessary
+information regarding the *client's*:
+(a) knowledge and experience in the investment field relevant to the specific type of
+investment or service;
+(b) financial situation; and
+(c) investment objectives,
+so as to enable the *firm* to make the recommendation which is suitable for the
+*client*.
+9.2.2 R The information regarding the investment objectives of a *client* must include,
+where relevant, information on the length of time for which the *client* wishes to hold
+the investment, preferences regarding risk taking, risk profile, and the purposes of
+the investment.
+9.2.3 G The information regarding the financial situation of a *client* should include,
+where relevant, information on the source and extent of regular income, assets
+including liquid assets, and regular financial commitments.
+9.2.4 R A *firm* must not make a *personal recommendation* where it does not obtain the
+information required under 9.2.1R.
+9.2.5 G A *firm* is entitled to rely on information provided by its *clients* unless it
+is aware that the information is manifestly out of date, inaccurate or incomplete.
+9.2.6 E Failing to keep records of the information obtained under 9.2.1R and 9.2.2R
+may be relied on as tending to show contravention of COBS 9.2.1R.
+9.4 Suitability reports
+9.4.1 R A *firm* must provide a suitability report to a *retail client* if the *firm*
+makes a *personal recommendation* to the *client* and the *client* acts on it.
+9.4.2 R The suitability report must, at least, specify the *client's* demands and
+needs, explain why the *firm* has concluded that the recommended transaction is suitable
+having regard to the information obtained under COBS 9.2.1R, and explain any possible
+disadvantages of the transaction.
+9.4.3 G The *FCA* expects the suitability report to be clear and concise, and to be
+provided before the transaction is concluded where practicable.

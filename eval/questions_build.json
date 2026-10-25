@@ -1,0 +1,229 @@
+{
+ "timestamp": "2026-10-25T16:38:36",
+ "seed": 13,
+ "model": "openai:gpt-6.1-sol",
+ "excluded_dev_targets": [
+  "COBS 15.2.1R",
+  "COBS 3.5.3R",
+  "COBS 3.5.6R",
+  "COBS 4.2.1R",
+  "COBS 4.2.5G",
+  "COBS 4.5A.10R",
+  "COBS 4.5A.12R",
+  "COBS 4.8.2R",
+  "COBS 9.2.1R",
+  "COBS 9.2.6R",
+  "COBS 9A.2.1R",
+  "PRIN 2.1.1R",
+  "PRIN 2A.2.14R",
+  "PRIN 2A.2.1R",
+  "PRIN 2A.2.8R",
+  "SYSC 10.1.10R",
+  "SYSC 10.1.11AAR",
+  "SYSC 10.1.11R",
+  "SYSC 15A.2.1R",
+  "SYSC 15A.2.5R",
+  "SYSC 18.4.2R",
+  "SYSC 18.4.4R",
+  "SYSC 25.2.3R",
+  "SYSC 3.2.6HR",
+  "SYSC 3.2.6IR",
+  "SYSC 3.3.10R",
+  "SYSC 3.3.15R",
+  "SYSC 4.1.1-AR",
+  "SYSC 4.1.7R",
+  "SYSC 4.1.8G",
+  "SYSC 6.1.1R",
+  "SYSC 6.1.3-AR",
+  "SYSC 6.1.3R",
+  "SYSC 6.2.1R",
+  "SYSC 6.3.8R",
+  "SYSC 6.3.9R",
+  "SYSC 8.1.1R"
+ ],
+ "prompts": {
+  "qgen_single": "qgen_single_v1@5d34faca071f",
+  "qgen_multi": "qgen_multi_v1@b6c71fbf4b9b",
+  "qgen_unanswerable": "qgen_unanswerable_v1@0720ce861a43",
+  "qgen_coverage_check": "qgen_coverage_check_v1@43b1dd70c6fc"
+ },
+ "skipped": [
+  {
+   "ref": "PRIN 3.4.-1R",
+   "kind": "answerable",
+   "reason": "The provision only lists activities excluded from cross-referenced provisions, without enough standalone substantive content to support a clear practitioner question."
+  },
+  {
+   "ref": "SYSC 1.5.3R",
+   "kind": "answerable",
+   "reason": "The provision consists solely of definitions of terms used in the significant SYSC firm assessment."
+  },
+  {
+   "ref": "SYSC 23.3.2G",
+   "kind": "answerable",
+   "reason": "The provision only explains the scope of columns in a cross-referenced table and contains no standalone substantive guidance."
+  },
+  {
+   "ref": "COBS 8.1.6G",
+   "kind": "answerable",
+   "reason": "The provision only signposts other Handbook obligations relevant to client agreements and does not set out substantive requirements itself."
+  },
+  {
+   "ref": "COBS 3.2.1R",
+   "kind": "answerable",
+   "reason": "The provision is purely definitional, specifying who counts as a firm's client."
+  },
+  {
+   "ref": "COBS 1.1.1AR",
+   "kind": "answerable",
+   "reason": "The provision is an application table specifying which COBS sections apply to deposit-related activities, rather than a substantive requirement."
+  },
+  {
+   "ref": "COBS 23.3.4G",
+   "kind": "answerable",
+   "reason": "The provision is purely definitional guidance explaining what constitutes a key risk factor."
+  },
+  {
+   "ref": "COBS 2.3.11AG",
+   "kind": "answerable",
+   "reason": "This is introductory signposting to subsequent guidance and evidential provisions; it does not itself describe any arrangements or provide a substantive compliance standard."
+  },
+  {
+   "ref": "COBS 16A.4.4G",
+   "kind": "answerable",
+   "reason": "The provision is purely definitional guidance explaining what constitutes a contingent liability transaction."
+  }
+ ],
+ "rejected_unanswerable": [],
+ "cost_usd": 0.3949,
+ "llm_calls": 130,
+ "counts": {
+  "answerable": 60,
+  "multi": 20,
+  "unanswerable": 20,
+  "injection": 10
+ },
+ "surplus_unanswerable": [
+  {
+   "question": "How much advance notice must we give a retail savings customer before making a disadvantageous change to their account's interest rate?",
+   "topic": "Retail banking deposits (BCOBS)",
+   "verdict": "not_covered",
+   "reason": "",
+   "retrieved": []
+  },
+  {
+   "question": "How long does a customer have to refer a complaint to the Financial Ombudsman Service after our final response, and what exceptions can extend that deadline?",
+   "topic": "Complaints handling and the Financial Ombudsman (DISP)",
+   "verdict": "not_covered",
+   "reason": "",
+   "retrieved": []
+  },
+  {
+   "question": "What additional FSCS protection is available for a temporary high balance arising from the sale of a customer's main home, and how long does that protection last?",
+   "topic": "FSCS compensation limits (COMP)",
+   "verdict": "not_covered",
+   "reason": "",
+   "retrieved": []
+  },
+  {
+   "question": "Which SUP notification form must an FCA-authorised firm submit when changing its registered name, and what is the notification deadline?",
+   "topic": "Regulatory reporting and notifications (SUP)",
+   "verdict": "not_covered",
+   "reason": "",
+   "retrieved": []
+  },
+  {
+   "question": "Under UK MAR, how long must an issuer retain an insider list after it is drawn up or updated?",
+   "topic": "Market abuse and insider lists (MAR)",
+   "verdict": "not_covered",
+   "reason": "",
+   "retrieved": []
+  },
+  {
+   "question": "Can an authorised firm obtain a refund of its FCA annual periodic fee if it cancels its permissions halfway through the fee year?",
+   "topic": "FCA fees (FEES)",
+   "verdict": "not_covered",
+   "reason": "",
+   "retrieved": []
+  },
+  {
+   "question": "What minimum liquidity coverage ratio must a UK bank maintain, and over what stress period are net cash outflows measured?",
+   "topic": "PRA capital and liquidity rules",
+   "verdict": "not_covered",
+   "reason": "The provisions do not specify a minimum liquidity coverage ratio for UK banks or the stress period for measuring net cash outflows. They concern pensions, investment promotions, remuneration disclosures and fund documentation.",
+   "retrieved": [
+    "COBS 19.12.23R",
+    "COBS 19.12.31R",
+    "COBS 4.12B.50R",
+    "COBS 6.4.4DG",
+    "COBS 18.5.10E"
+   ]
+  },
+  {
+   "question": "Must a UK bank deduct income tax before paying interest on an ordinary savings account held by a UK-resident individual?",
+   "topic": "UK tax",
+   "verdict": "not_covered",
+   "reason": "None of the supplied provisions addresses whether banks must deduct income tax from interest paid on ordinary savings accounts. The provisions concerning deposits address COBS application, while the tax provision concerns pension savings.",
+   "retrieved": [
+    "COBS 18.5.10E",
+    "COBS 11.7A.2R",
+    "COBS 19.4.18R",
+    "COBS 1.1.1AR",
+    "SYSC 24 Annex 1G"
+   ]
+  },
+  {
+   "question": "How long after its confirmation statement review period ends does a UK private company have to file its confirmation statement?",
+   "topic": "Company law",
+   "verdict": "not_covered",
+   "reason": "The provisions address client trade confirmations, disclosures and record retention, not the deadline for a UK private company to file its confirmation statement after its review period ends.",
+   "retrieved": [
+    "COBS 16.2.7R",
+    "COBS 6.4.5R",
+    "COBS 16.2.1R",
+    "COBS 18.5.14R",
+    "COBS Sch 1.3G"
+   ]
+  },
+  {
+   "question": "How much statutory annual leave is a full-time employee working five days a week entitled to, and can bank holidays count towards that entitlement?",
+   "topic": "Employment law",
+   "verdict": "not_covered",
+   "reason": "The provisions do not address statutory annual leave entitlement or whether bank holidays can count towards it. They concern pensions, investment disclosures, and temporary UK certification roles.",
+   "retrieved": [
+    "COBS 19.9.7R",
+    "COBS 19.6.8E",
+    "COBS 4.5.11G",
+    "SYSC 27 Annex 1G",
+    "COBS 18.5A.11R"
+   ]
+  },
+  {
+   "question": "What is the UK GDPR deadline for responding to a customer's subject access request, and when can that deadline be extended?",
+   "topic": "Data protection (UK GDPR)",
+   "verdict": "not_covered",
+   "reason": "The provisions do not state the UK GDPR deadline for responding to subject access requests or the circumstances in which that deadline may be extended.",
+   "retrieved": [
+    "SYSC 25 Annex 1G",
+    "COBS 15.3.1R",
+    "COBS 19.4.6CR",
+    "PRIN 2A.6.2R",
+    "COBS 19.11.35R"
+   ]
+  },
+  {
+   "question": "Under the Electronic Money Regulations 2011, can an e-money issuer charge a customer for redeeming their remaining balance when the customer closes the account?",
+   "topic": "Payment services and e-money regulations",
+   "verdict": "not_covered",
+   "reason": "The provisions address the application of the Principles and Consumer Duty to electronic money issuers, but do not state whether redemption fees may be charged when a customer closes an account. The reference to Part 5 of the Electronic Money Regulations does not provide the relevant redemption-fee requirements.",
+   "retrieved": [
+    "PRIN 3.1.8G",
+    "COBS 18.12.28R",
+    "PRIN 2A.1.7R",
+    "PRIN 3.2.6R",
+    "PRIN 3.2.1CG"
+   ]
+  }
+ ],
+ "note": "unanswerable reselected round-robin by topic from the same 32 candidates (no new calls)"
+}

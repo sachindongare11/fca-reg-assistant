@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+# FCA content is not redistributable (Handbook T&Cs clauses 15, 20, 43).
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# FCA-authored API docs, kept local
+docs/handbook-api*
+# Full eval transcripts quote Handbook text at length (T&Cs clauses 20, 43); summaries (.md) are kept.
+eval/results/*.json
+*.egg-info/
+.DS_Store
